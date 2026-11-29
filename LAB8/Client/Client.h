@@ -22,6 +22,6 @@ class Client{
     int getID();
     double getReceipt();
     double getBalance();
-    double virtual calDiscount();
-    void virtual withdraw(double);
+    virtual double calDiscount();
+    virtual void withdraw(double);
 };
